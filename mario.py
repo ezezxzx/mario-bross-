@@ -54,7 +54,7 @@ class Enemigo:
 
     def atacar(self, objetivo):
         print(f"{self.tipo} ataca a {objetivo.nombre} causando {self.danio} de daño.")
-        objetivo.perder_vida(self.danio)
+        objetivo.perder_vidas(self.danio)
         
 
 
